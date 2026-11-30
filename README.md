@@ -67,7 +67,7 @@ npm run start    # serve the production build
 | Browser checks (after a build) | `npm run test:browser` |
 | Live RLS posture against your project | `npm run test:rls` |
 
-Every PR to `master` runs `npm run verify` in GitHub Actions, and the `Merge readiness` check gates the merge. Details are in [VERIFICATION.md](./VERIFICATION.md).
+Every PR to `master` runs `npm run verify` in GitHub Actions, and the `Merge readiness` check gates the merge. Details are in [VERIFICATION.md](./documentation/VERIFICATION.md).
 
 ---
 
@@ -79,7 +79,7 @@ Every PR to `master` runs `npm run verify` in GitHub Actions, and the `Merge rea
 - [ROLES_AND_ROUTES](./documentation/ROLES_AND_ROUTES.md): RBAC reference
 - [CONVENTIONS](./documentation/CONVENTIONS.md): coding standards and known limitations
 - [RAG_CONTENT_GUIDELINES](./documentation/RAG_CONTENT_GUIDELINES.md): writing chatbot knowledge-base documents
-- [VERIFICATION](./VERIFICATION.md): PR checks and CI
+- [VERIFICATION](./documentation/VERIFICATION.md): PR checks and CI
 - [AGENTS](./AGENTS.md): notes for contributors and coding agents
 - [supabase/functions/chat](./supabase/functions/chat/README.md): mobile chatbot Edge Function (kept in sync with `/api/chat`)
 - [tools/perf](./tools/perf/README.md): user-action performance benchmark

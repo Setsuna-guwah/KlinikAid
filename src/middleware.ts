@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { contentSecurityPolicy } from "../csp.mjs";
+import { contentSecurityPolicy } from "./lib/csp.mjs";
 import { updateSession } from "@/lib/supabase/middleware";
 import { errorResponse } from "@/lib/api-response";
 import {
