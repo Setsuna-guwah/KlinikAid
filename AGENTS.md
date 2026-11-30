@@ -23,14 +23,14 @@ put its values in a file that gets tracked.
 | Typecheck | `npx tsc --noEmit` |
 | Lint | `npm run lint` |
 | Build | `npm run build` |
-| Unit tests | `npm test` (`npx vitest run`, then the CSP check in `next.config.test.mjs` via `node --test`; `--watch` via `npm run test:watch`) |
+| Unit tests | `npm test` (vitest with `config/vitest.config.ts`, then the CSP check in `config/next.config.test.mjs` via `node --test`; `--watch` via `npm run test:watch`) |
 | Live RLS posture | `npm run test:rls` — anon key vs the real project; needs `.env.local`, not part of `npm test`. The script adds the Node 20 WebSocket flag itself, so no extra env is needed. |
 
 `npm run review` runs automated verification via `npm run verify`.
 
 ## Verification
 
-Before verification or opening a PR, read [VERIFICATION.md](VERIFICATION.md).
+Before verification or opening a PR, read [VERIFICATION.md](documentation/VERIFICATION.md).
 The shared local/CI command is npm run verify. Use draft PRs for worker output;
 request acceptance review after the Merge readiness check passes. Reuse the
 successful run for its tested revision rather than repeating its checks in the
@@ -60,7 +60,7 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=placeholder npm run build
 ### What the test suite does and does not cover
 
 Vitest, `src/**/*.test.ts`, node environment, no DOM, plus the `node:test` file
-`next.config.test.mjs` at the repo root, which `npm test` runs after vitest and vitest's
+`config/next.config.test.mjs`, which `npm test` runs after vitest and vitest's
 `include` would otherwise ignore. The vitest files cover the two central
 modules that the "a failed query is not an empty query" fixes depend on:
 

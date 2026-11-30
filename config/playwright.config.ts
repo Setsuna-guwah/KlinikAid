@@ -3,12 +3,14 @@ import { defineConfig } from "@playwright/test";
 const port = Number(process.env.VERIFY_PORT || 3098);
 
 export default defineConfig({
-  testDir: "./e2e",
+  testDir: "../e2e",
+  // Keep artifacts at the repo root, where .gitignore and CI expect them.
+  outputDir: "../test-results",
   fullyParallel: false,
   workers: 1,
   retries: 0,
   timeout: 30_000,
-  reporter: [["list"], ["html", { open: "never" }]],
+  reporter: [["list"], ["html", { open: "never", outputFolder: "../playwright-report" }]],
   use: {
     baseURL: `http://127.0.0.1:${port}`,
     browserName: "chromium",

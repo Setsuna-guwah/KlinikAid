@@ -8,12 +8,12 @@
     "start": "next start",
     "lint": "next lint",
     "review": "npm run verify --",
-    "test": "vitest run && node --test next.config.test.mjs",
-    "test:watch": "vitest",
-    "test:chat-eval": "CHAT_RETRIEVAL_EVAL=live NODE_OPTIONS=\"$NODE_OPTIONS --experimental-websocket\" node --env-file=.env.local node_modules/vitest/vitest.mjs run src/lib/chat/retrieval-eval.test.ts",
-    "test:rls": "NODE_OPTIONS=\"$NODE_OPTIONS --experimental-websocket\" vitest run --config vitest.rls.config.ts",
+    "test": "vitest run --config config/vitest.config.ts && node --test config/next.config.test.mjs",
+    "test:watch": "vitest --config config/vitest.config.ts",
+    "test:chat-eval": "CHAT_RETRIEVAL_EVAL=live NODE_OPTIONS=\"$NODE_OPTIONS --experimental-websocket\" node --env-file=.env.local node_modules/vitest/vitest.mjs run --config config/vitest.config.ts src/lib/chat/retrieval-eval.test.ts",
+    "test:rls": "NODE_OPTIONS=\"$NODE_OPTIONS --experimental-websocket\" vitest run --config config/vitest.rls.config.ts",
     "typecheck": "tsc --noEmit",
-    "test:browser": "playwright test",
+    "test:browser": "playwright test --config config/playwright.config.ts",
     "verify": "node tools/verify.mjs"
   },
   "dependencies": {

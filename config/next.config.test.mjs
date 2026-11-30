@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import config from "./next.config.mjs";
-import { contentSecurityPolicy } from "./csp.mjs";
+import config from "../next.config.mjs";
+import { contentSecurityPolicy } from "../src/lib/csp.mjs";
 
 const nonce = "test-nonce-8nGvVd3Y";
 

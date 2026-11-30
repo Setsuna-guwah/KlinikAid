@@ -126,4 +126,4 @@ To understand specific modules and standards of the KlinikAid project, review th
 * **[RBAC & Routing Protocol](./ROLES_AND_ROUTES.md)**: See how routes are allocated, landing pages are defined, and system logs are mapped.
 * **[Coding Standards & Conventions](./CONVENTIONS.md)**: Review developers' contribution rules, standing guidelines, and known project constraints.
 * **[RAG Content Guidelines](./RAG_CONTENT_GUIDELINES.md)**: Write and format documents for the chatbot knowledge base.
-* **[PR Verification](../VERIFICATION.md)**: The checks every PR runs (`npm run verify`) and the CI merge gate.
+* **[PR Verification](./VERIFICATION.md)**: The checks every PR runs (`npm run verify`) and the CI merge gate.

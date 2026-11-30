@@ -7,9 +7,10 @@ import path from "node:path";
 // run it with `npm run test:rls`. Only the public (browser-shipped) values are
 // used -- never the service-role key, since that bypasses the RLS under test.
 export default defineConfig({
+  root: path.resolve(__dirname, ".."),
   resolve: {
     alias: {
-      "@": path.resolve(__dirname, "./src"),
+      "@": path.resolve(__dirname, "../src"),
     },
   },
   test: {
