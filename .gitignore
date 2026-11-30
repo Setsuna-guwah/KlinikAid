@@ -61,6 +61,7 @@ issues.md
 
 # IDE / Agent Settings
 .agents/
+.claude/
 
 # Agent / IDE tool state (recreated by the tools; never project source)
 .antigravity/
